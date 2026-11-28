@@ -10,6 +10,17 @@ Using randomized A/B test data from the **Criteo Uplift dataset** (~1.40M random
 ## Key Visualization
 ![Qini Curve](qini_curve.png)
 
+### Live Interactive Uplift & ROI Simulator
+[![Live Streamlit App](https://shields.io🚀_Live_App-Streamlit_Cloud-FF4B4B?style=for-the-badge)](https://criteo-uplift-experimentation-hbzhectt9a8jqszqur5t85.streamlit.app
+)
+
+![Executive Uplift KPIs](criteo_uplift_dashboard_overview1.png.png)
+![Uplift Segmentation & Qini Curve](criteo_uplift_dashboard_overview2.png.png)
+![Net Incremental Profit Curve](criteo_roi_profit_curve.png)
+![ROI Decile Table](criteo_roi_decile_table.png)
+![Scored Persuadable Cohort](criteo_scored_cohort.png)
+
+
 ## Uplift Performance by Targeted Decile
 
 | Segment | Users | Control Conv % | Treatment Conv % | Actual Lift % |
